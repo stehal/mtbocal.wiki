@@ -1,12 +1,12 @@
 # Global MTBO Race Calendar FAQ
 
 - [How do I find an MTBO race?](#how-do-i-find-an-mtbo-race-)
-- [Which races are included in the calendar?](#which-races-are-included-in-the-calendar-)
-- [Why aren't races included from my federation?](#why-aren-t-races-included-from-my-federation-)
+- [Which races are included in the Global MTBO Race Calendar?](#which-races-are-included-in-the-calendar-)
+- [Why aren't races from my federation included?](#why-aren-t-races-included-from-my-federation-)
 - [Can anybody add their own races to Global MTBO Race Calendar?](#can-anybody-add-their-own-races-to-global-mtbo-race-calendar-)
 
 ## How do I find an MTBO race?
-Open the [Global MTBO Calendar](https://calendar.google.com/calendar?cid=Y2t0cHI5cDA4b3IxMmcwODIwZzgza2NlMG9AZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ) (if you have a google login or [here if you don't](https://calendar.google.com/calendar/embed?src=cktpr9p08or12g0820g83kce0o%40group.calendar.google.com&ctz=Europe%2FStockholm) )
+Open the [Global MTBO Race Calendar here](https://calendar.google.com/calendar?cid=Y2t0cHI5cDA4b3IxMmcwODIwZzgza2NlMG9AZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ) (if you have a google login or [here if you don't](https://calendar.google.com/calendar/embed?src=cktpr9p08or12g0820g83kce0o%40group.calendar.google.com&ctz=Europe%2FStockholm) )
 
 ## Which races are included in the calendar?
 Events are currently imported automatically from the following federations' fixture lists (Australia, Czech Republic, Norway, Portugal, IOF, Sweden, Switzerland). 
