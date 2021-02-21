@@ -11,7 +11,7 @@ Open the [Global MTBO Race Calendar here](https://calendar.google.com/calendar?c
 ## Which races are included in the calendar?
 Events are currently imported automatically from the following federations' fixture lists (Australia, Czech Republic, Norway, Portugal, IOF, Sweden, Switzerland). 
 
-Thanks to volunteers maintaining unofficial fixture lists for Spain and Bulgaria these are also included.
+Thanks to volunteers maintaining unofficial fixture lists for Spain and Bulgaria these countries' races are also included.
 
 ## Why aren't races included from my federation?
 Events are only imported from fixture lists which support the [iCalendar](https://icalendar.org/) format (an open standard for exchanging calendar information). 
