@@ -27,7 +27,7 @@ Thanks to volunteers maintaining unofficial fixture lists for Spain and Bulgaria
 ## Why aren't races included from my federation?
 Events are only imported from fixture lists which support the [iCalendar](https://icalendar.org/) format (an open standard for exchanging calendar information). 
 
-If your federation's fixture calendar does support iCalendar events but their events are missing then [let me know](elah.nevets@gmail.com) and I'll add it to the import list. 
+If your federation's fixture calendar does support iCalendar events but their events are missing from the Global MTBO Race Calendar then [let me know](elah.nevets@gmail.com) and I'll add it to the import list. 
 
 If your federation's fixture list doesn't support iCalendar format then let them know (because they should!).
 
