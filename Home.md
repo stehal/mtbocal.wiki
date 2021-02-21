@@ -9,7 +9,7 @@
 Open the [Global MTBO Race Calendar here](https://calendar.google.com/calendar?cid=Y2t0cHI5cDA4b3IxMmcwODIwZzgza2NlMG9AZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ) if you have a google login, or [here if you don't](https://calendar.google.com/calendar/embed?src=cktpr9p08or12g0820g83kce0o%40group.calendar.google.com&ctz=Europe%2FStockholm).
 
 ## Which races are included in the calendar?
-Events are currently imported automatically from the following federations' fixture lists (Australia, Czech Republic, Norway, Portugal, IOF, Sweden, Switzerland). 
+Events are currently imported automatically from the following federations' fixture lists (Australia, Czech Republic, Norway, Portugal, IOF, Sweden and Switzerland). 
 
 Thanks to volunteers maintaining unofficial fixture lists for Spain and Bulgaria these countries' races are also included.
 
