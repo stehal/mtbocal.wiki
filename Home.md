@@ -16,7 +16,7 @@ Thanks to volunteers maintaining unofficial fixture lists for Spain and Bulgaria
 ## Why aren't races included from my federation?
 Events are only imported from fixture lists which support the [iCalendar](https://icalendar.org/) format (an open standard for exchanging calendar information). 
 
-If your federation's eventsare missing and their fixture calendar does support iCalendar then [let me know](elah.nevets@gmail.com) and I'll add it to the import list. If your federation's fixture list doesn't support iCalendar format let them know (because they should!).
+If your federation's fixture calendar does support iCalendar events but their events are missing then [let me know](elah.nevets@gmail.com) and I'll add it to the import list. If your federation's fixture list doesn't support iCalendar format then let them know (because they should!).
 
 ## Can anybody add their own races to Global MTBO Race Calendar?
 Yes! The easiest way to do this is to create a custom google calendar containing **only** the events which you want to enclude. Make sure you mark your event calendar as **public** and send a link to [elah.nevets@gmail.com](elah.nevets@gmail.com) so that I can include them. Once your calendar has been added to the list of imported calendars any subsequent changes you make will be automatically included in the Global MTBO Calendar.
