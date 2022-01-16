@@ -23,8 +23,6 @@ Events are currently imported automatically from the following federations' fixt
 - Sweden 
 - Switzerland
 
-Thanks to volunteers maintaining unofficial fixture lists for Spain and Bulgaria these countries' races are also included.
-
 ## Why aren't races included from my federation?
 Events are only imported from fixture lists which support the [iCalendar](https://icalendar.org/) format (an open standard for exchanging calendar information). 
 
