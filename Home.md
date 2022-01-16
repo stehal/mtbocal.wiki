@@ -16,9 +16,10 @@ Open the [Global MTBO Race Calendar here](https://calendar.google.com/calendar?c
 Events are currently imported automatically from the following federations' fixture lists: 
 - Australia
 - Czech Republic 
+- IOF
+- Latvia
 - Norway 
 - Portugal 
-- IOF 
 - Sweden 
 - Switzerland
 
@@ -34,6 +35,6 @@ If your federation's fixture list doesn't support iCalendar format then let them
 ## Can anybody add their own races to Global MTBO Race Calendar?
 Yes! 
 
-The easiest way to do this is to create your own google calendar containing only the events which you want to be included. Make sure you mark your event calendar as public and send a link to [elah.nevets@gmail.com](elah.nevets@gmail.com) so that I can include them. 
+The easiest way to do this is to create your own google calendar containing only the races which you want to be included. Make sure you mark your event calendar as public and send a link to [elah.nevets@gmail.com](elah.nevets@gmail.com) so that I can include them. 
 
 Once your calendar has been added to the list of imported calendars any subsequent changes you make will be automatically included in the Global MTBO Race Calendar.
